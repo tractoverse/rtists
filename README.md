@@ -6,6 +6,8 @@
 
 <!-- badges: start -->
 
+[![CRAN
+status](https://www.r-pkg.org/badges/version/rtists)](https://cran.r-project.org/package=rtists)
 [![R-CMD-check](https://github.com/tractoverse/rtists/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tractoverse/rtists/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/tractoverse/rtists/branch/main/graph/badge.svg)](https://app.codecov.io/gh/tractoverse/rtists)
